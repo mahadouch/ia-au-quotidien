@@ -39,6 +39,13 @@
   nav.site-nav{display:flex;gap:8px;flex-wrap:wrap}
   nav.site-nav a{text-decoration:none;color:var(--ink-soft);font-size:.92rem;font-weight:500;padding:8px 12px;border-radius:999px}
   nav.site-nav a:hover{background:var(--accent-soft);color:#3730a3}
+  @media (max-width:600px){
+    header.site .wrap{min-height:0;padding-top:10px;padding-bottom:12px;row-gap:6px}
+    .brand span.txt{font-size:.95rem}
+    nav.site-nav{gap:4px}
+    nav.site-nav a{font-size:.86rem;padding:6px 10px}
+  }
+
 
   .doc-head{padding:clamp(34px,6vw,58px) 0 8px}
   .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#3730a3;background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin:0 0 20px}
